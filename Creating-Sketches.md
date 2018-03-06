@@ -1,10 +1,16 @@
-## Introduction
-Sketches for a project sit together in a sketches directory. A sketch is a directory with two required files:
+## Starting a project
+It is best practice to create a project folder outside of Hedron. This is advantageous, because:
+
+1. The project can exist as it's own repository
+2. You can install dependencies from NPM without polluting Hedron's own dependencies
+
+Inside the project folder, you'll want to have a "sketches" folder, this is what you'll point Hedron to.
+
+## Sketch
+Sketches together in the sketches directory. A sketch is itself directory with two required files:
 
 - config.js
 - index.js
-
-See the [Solid](https://github.com/nudibranchrecords/hedron/tree/master/example-projects/simple/sketches/solid) sketch for some useful commented code.
 
 ## config.js
 
