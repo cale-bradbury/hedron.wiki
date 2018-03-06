@@ -1,4 +1,3 @@
-# Hedron User Guide
 Here is a quick overview of how to use Hedron.
 
 ## Sketches
