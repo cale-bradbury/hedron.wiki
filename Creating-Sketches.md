@@ -114,6 +114,13 @@ class Solid {
     // Do one shapeshift to start (hides all but one mesh)
     this.shapeShift()
   }
+						 
+ 	/** HEDRON TIP **
+		Hedron calls desctructor when the sketch gets deleted.
+	**/
+  destructor (scene) {
+		
+	}
 
   /** HEDRON TIP **
     The update method is called every frame by hedron.
