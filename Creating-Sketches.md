@@ -61,8 +61,11 @@ const THREE = require('three')
   Hedron sketches must be a class
 **/
 class Solid {
-
-  constructor () {
+	
+	/** HEDRON TIP **
+		Hedron passes in a refrence to the hedron scene this sketch is a part of
+	**/
+  constructor (scene) {
     /** HEDRON TIP **
       Must define a "root" property as a THREE.Group or THREE.Object3D
       Hedron looks for this and will add it to the scene.
